@@ -4,7 +4,7 @@
 </p>
 
 <p>
-  <img src="./assets/toolbox.svg" width="100%" alt="Toolbox"/>
+  <img src="https://raw.githubusercontent.com/h3nkal1ky/h3nkal1ky/cced420849cc834d9e98579bd2cc1a7de44b943c/assets/toolbox.svg" width="100%" alt="Toolbox"/>
 </p>
 
 <p>
