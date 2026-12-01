@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="h3nky terminal"/>
+  <img src="./assets/banner.svg?v=2" width="100%" alt="h3nky terminal"/>
 </p>
 
 ## 🛠 Stack & Tool Box
