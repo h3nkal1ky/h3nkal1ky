@@ -12,3 +12,13 @@
 </p>
 
 [observability](https://github.com/nice77/observability) — Log collection and infrastructure monitoring.
+
+<p>
+  <img src="./assets/contacts.svg" width="100%" alt="Contacts"/>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/u/h3nkal1ky/"><img src="https://img.shields.io/badge/LeetCode-090d0a?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode"/></a>
+  <a href="https://discord.com/users/456897274711244802"><img src="https://img.shields.io/badge/Discord-090d0a?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord"/></a>
+  <a href="https://t.me/h3nky"><img src="https://img.shields.io/badge/Telegram-090d0a?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram"/></a>
+</p>
