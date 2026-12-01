@@ -1,10 +1,18 @@
 
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="h3nky terminal"/>
+</p>
+
 ## 🛠 Stack & Tool Box
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,bash,linux,git,github,vscode&theme=dark" width="420" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=python,bash,linux,git,github,vscode&theme=dark" width="420" alt="Development tools"/>
 </p>
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,prometheus,grafana,obsidian,codex&theme=dark" width="348" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=docker,prometheus,grafana,obsidian,codex&theme=dark" width="348" alt="Infrastructure and productivity tools"/>
 </p>
+
+## Projects
+
+[observability](https://github.com/nice77/observability) — Log collection and infrastructure monitoring.
