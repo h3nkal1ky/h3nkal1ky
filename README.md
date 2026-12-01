@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**h3nkal1ky/h3nkal1ky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="h3nky"/>
+</p>
 
-Here are some ideas to get you started:
+## Stack & Tool Box
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,git,github,vscode&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,prometheus,grafana&theme=dark" />
+</p>
+
+## Projects
+
+[observability](https://github.com/nice77/observability) — log collection and infrastructure monitoring.
