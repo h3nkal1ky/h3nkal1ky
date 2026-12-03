@@ -22,3 +22,5 @@
 </p>
 
 [observability](https://github.com/nice77/observability) — Log collection and infrastructure monitoring.
+
+[urls-copy](https://github.com/h3nkal1ky/urls-copy) — One-click copying of clean tab URLs in Safari. **Built with AI (OpenAI Codex).**
